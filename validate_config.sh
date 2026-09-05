@@ -1,3 +1,5 @@
+#!/bin/bash
+
 echo "Start quality check of project..."
 echo "========================================================"
 

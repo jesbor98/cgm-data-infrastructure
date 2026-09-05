@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # 1. Genererate random decimal between 2.0 och 15.0
 GLUCOSE_VAL=$(awk -v min=2 -v max=15 'BEGIN{srand(); print min+rand()*(max-min)}')
 TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
