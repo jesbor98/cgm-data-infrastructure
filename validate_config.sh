@@ -15,8 +15,8 @@ echo "generate_data.sh is syntactically correct."
 
 # --- CONTROL 2: Glucose logic-check  ---
 echo "Checks threshold values for glucose..."
-LOW_VAL=$(grep "low_glucose =" app.py | awk -F'= ' '{print $2}')
-HIGH_VAL=$(grep "high_glucose =" app.py | awk -F'= ' '{print $2}')
+LOW_VAL=$(grep "LOW_GLUCOSE =" app.py | awk -F'= ' '{print $2}')
+HIGH_VAL=$(grep "HIGH_GLUCOSE =" app.py | awk -F'= ' '{print $2}')
 
 echo "   Low_glucose: $LOW_VAL mmol/L"
 echo "   High_glucose: $HIGH_VAL mmol/L"
