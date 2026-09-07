@@ -9,7 +9,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy rest of the application code (app.py)
-COPY app.py .
+COPY . .
 
  # Make directory for SQLite database
 RUN mkdir data
