@@ -5,7 +5,7 @@ echo "========================================================"
 
 # --- CONTROL 1: Bash Syntax-check ---
 echo "Checking syntax in generate_data.sh..."
-# 'bash -n' läser skriptet och letar efter fel utan att köra det
+# 'bash -n' read the script and check for syntax errors
 if ! bash -n generate_data.sh; then
     echo "ERROR: Syntaxerrors found in generate_data.sh!"
     exit 1

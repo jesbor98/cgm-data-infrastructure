@@ -11,6 +11,9 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy rest of the application code (app.py)
 COPY app.py .
 
+ # Make directory for SQLite database
+RUN mkdir data
+
 # Expose the port FastAPI will run on
 EXPOSE 8000
 
